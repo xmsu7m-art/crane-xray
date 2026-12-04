@@ -1,4 +1,5 @@
 FROM alpine:3.20
+LABEL org.opencontainers.image.source="https://github.com/xmsu7m-art/crane-xray"
 
 # Xray v26.11.9, sha256 b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82 (verified against GitHub release digest)
 COPY Xray-linux-64.zip /tmp/xray.zip
